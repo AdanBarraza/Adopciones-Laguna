@@ -1,4 +1,9 @@
+cat << 'EOF' > .gitignore
 node_modules/
 .env
-*.log
-dist/
+.env.local
+.env.production
+!.env.example
+.DS_Store
+frontend/dist/
+EOF
